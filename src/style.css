@@ -1,5 +1,24 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra verticalmente */
+  align-items: center;     /* centra horizontalmente */
+  height: 100vh;           /* toda la altura de la ventana */
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: white;
+  
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+#excuse {
+  font-size: 1.5em;
+  font-weight: bold;
 }
